@@ -1,0 +1,9 @@
+OrderID,Product,Category,Quantity,Price
+101,Laptop,Electronics,2,65000
+102,Mouse,Electronics,5,800
+103,Keyboard,Electronics,3,1500
+104,Chair,Furniture,4,3500
+105,Desk,Furniture,2,7000
+106,Monitor,Electronics,3,12000
+107,Table,Furniture,1,9000
+108,Headphones,Electronics,6,2500
